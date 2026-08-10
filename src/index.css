@@ -19,4 +19,9 @@ body {
 
 button, input { font: inherit; }
 
+:focus-visible {
+  outline: 3px solid #4f46e5;
+  outline-offset: 3px;
+}
+
 ::selection { background: #c4b5fd; color: #251b3f; }
