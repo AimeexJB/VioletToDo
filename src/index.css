@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  color: #251b3f;
+  background:
+    radial-gradient(circle at 12% 12%, rgba(216, 180, 254, .55), transparent 27rem),
+    radial-gradient(circle at 88% 84%, rgba(167, 243, 208, .38), transparent 25rem),
+    #f9f7ff;
+}
+
+button, input { font: inherit; }
+
+::selection { background: #c4b5fd; color: #251b3f; }
